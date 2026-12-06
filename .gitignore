@@ -1,0 +1,40 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+.venv/
+venv/
+**/venv/
+
+# Django database and generated files
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# React dependencies and build files
+node_modules/
+dist/
+build/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# PyCharm and editor settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# PyCharm sample file
+/main.py
+
+# Backup files
+*.bak
