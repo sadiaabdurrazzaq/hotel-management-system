@@ -147,10 +147,11 @@ MAILERS = {
 
 
 # Allows React frontend to communicate with Django
+
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "https://hotel-management-system-qrjl.netlify.app",
 ]
-
 
 AUTH_USER_MODEL = 'accounts.User'
 
